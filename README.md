@@ -126,10 +126,12 @@ You can also use the Live Server extension in Visual Studio Code to run the proj
 
 🔗 Project Links
 
-- Live Demo: "View Image Gallery" (ADD_YOUR_LIVE_DEMO_LINK)
+- Live Demo: "View Image Gallery" (https://pragya158.github.io/CodeAlpha_imageGallery/)
 
 
-- Demo Video: "Watch Project Demo" (ADD_YOUR_DEMO_VIDEO_LINK)
+- Demo Video:
+  
+
 
 
 - GitHub Repository: "View Source Code" (https://github.com/Pragya158/CodeAlpha_imageGallery.git)
