@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Image Gallery</title>
+    <script src="https://kit.fontawesome.com/718141f762.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Image-Gallery</h1>
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="Search Images...." />
+      </div>
+    </header>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn active" data-filter="nature">Nature</button>
+      <button class="filter-btn active" data-filter="animals">Animals</button>
+      <button class="filter-btn active" data-filter="architecture">
+        Architecture
+      </button>
+      <button class="filter-btn active" data-filter="animation">Animation</button>
+      <button class="filter-btn active" data-filter="technology">Technology</button>
+      <button class="filter-btn active" data-filter="favorites">
+        <i class="fa-solid fa-heart"></i>Favorites
+      </button>
+    </div>
+
+    <main class="gallery">
+      <div class="nature-img">
+        <div class="card" data-category="nature">
+          <img src="images/nature1.jpg" alt="Misty Mountains" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Misty Mountains</h3>
+            <span>Nature</span>
+          </div>
+        </div>
+        <div class="card" data-category="nature">
+          <img src="images/nature2.jpg" alt="Forest Waterfall" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Forest Waterfall</h3>
+            <span>Nature</span>
+          </div>
+        </div>
+        <div class="card" data-category="nature">
+          <img src="images/nature3.jpg" alt="Golden Sunset" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Golden Sunset</h3>
+            <span>Nature</span>
+          </div>
+        </div>
+        <div class="card" data-category="nature">
+          <img src="images/nature4.jpg" alt="Autumn Pathway" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Autumn Pathway</h3>
+            <span>Nature</span>
+          </div>
+        </div>
+        <div class="card" data-category="nature">
+          <img src="images/nature5.jpg" alt="Crystal Lake" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Crystal Lake</h3>
+            <span>Nature</span>
+          </div>
+        </div>
+        <div class="card" data-category="nature">
+          <img src="images/nature6.jpg" alt="Ocean Waves" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Ocean waves</h3>
+            <span>Nature</span>
+          </div>
+        </div>
+      </div>
+      <div class="animals-img">
+        <div class="card" data-category="animals">
+          <img src="images/animal1.jpg" alt="Wild Tiger" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Wild Tiger</h3>
+            <span>Animals</span>
+          </div>
+        </div>
+        <div class="card" data-category="animals">
+          <img src="images/animal2.jpg" alt="Snow Fox" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Snow Fox</h3>
+            <span>Animals</span>
+          </div>
+        </div>
+        <div class="card" data-category="animals">
+          <img src="images/animal3.jpg" alt="Colorful Macaw" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Colorful Macaw</h3>
+            <span>Animals</span>
+          </div>
+        </div>
+        <div class="card" data-category="animals">
+          <img src="images/animal4.jpg" alt="African Elephant" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>African Elephant</h3>
+            <span>Animals</span>
+          </div>
+        </div>
+        <div class="card" data-category="animals">
+          <img src="images/animal5.jpg" alt="Cute Rabbit" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Cute Rabbit</h3>
+            <span>Animals</span>
+          </div>
+        </div>
+        <div class="card" data-category="animals">
+          <img src="images/animal6.jpg" alt="Majestic Eagle" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Majestic Eagle</h3>
+            <span>Animals</span>
+          </div>
+        </div>
+      </div>
+      <div class="architecture-img">
+        <div class="card" data-category="architecture">
+          <img src="images/arch1.jpg" alt="Modern Skyscraper" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Modern Skyscraper</h3>
+            <span>Architecture</span>
+          </div>
+        </div>
+        <div class="card" data-category="architecture">
+          <img src="images/arch2.jpg" alt="Taj Mahal" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Taj Mahal</h3>
+            <span>Architecture</span>
+          </div>
+        </div>
+        <div class="card" data-category="architecture">
+          <img src="images/arch3.jpg" alt="Suspension Bridge" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Sunspension Bridge</h3>
+            <span>Architecture</span>
+          </div>
+        </div>
+        <div class="card" data-category="architecture">
+          <img src="images/arch4.jpg" alt="Glass Museum" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Glass Museum</h3>
+            <span>Architecture</span>
+          </div>
+        </div>
+        <div class="card" data-category="architecture">
+          <img src="images/arch5.jpg" alt="Spiral Staircase" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Spiral Staircase</h3>
+            <span>Architecture</span>
+          </div>
+        </div>
+        <div class="card" data-category="architecture">
+          <img src="images/arch6.jpg" alt="Historic Castle" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Historic Castle</h3>
+            <span>Architecture</span>
+          </div>
+        </div>
+      </div>
+      <div class="animation-img">
+        <div class="card" data-category="animation">
+          <img src="images/anim1.jpg" alt="Cyberpunk 3D Art" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Cyberpunk 3D Art</h3>
+            <span>Animation</span>
+          </div>
+        </div>
+        <div class="card" data-category="animation">
+          <img src="images/anim2.jpg" alt="Fantasy Island" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Fantasy Island</h3>
+            <span>Animation</span>
+          </div>
+        </div>
+        <div class="card" data-category="animation">
+          <img src="images/anim3.jpg" alt="Enchanted Forest" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Enchanted Forest</h3>
+            <span>Animation</span>
+          </div>
+        </div>
+        <div class="card" data-category="animation">
+          <img src="images/anim4.jpg" alt="Cute 3D Robot" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Cute 3D Robot</h3>
+            <span>Animation</span>
+          </div>
+        </div>
+        <div class="card" data-category="animation">
+          <img src="images/anim5.jpg" alt="Neon Cityscape" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Neon Cityscape</h3>
+            <span>Animation</span>
+          </div>
+        </div>
+        <div class="card" data-category="animation">
+          <img src="images/anim6.jpg" alt="Space Explorer" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Scape Explorer</h3>
+            <span>Animation</span>
+          </div>
+        </div>
+      </div>
+      <div class="tech-img">
+        <div class="card" data-category="technology">
+          <img src="images/tech1.jpg" alt="Developer Setup" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Developer Setup</h3>
+            <span>Technology</span>
+          </div>
+        </div>
+        <div class="card" data-category="technology">
+          <img src="images/tech2.jpg" alt="Artificial Intalligence" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Artificial Intelligence</h3>
+            <span>Technology</span>
+          </div>
+        </div>
+        <div class="card" data-category="technology">
+          <img src="images/tech3.jpg" alt="Circuit Motherboard" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Circuit Motherboard</h3>
+            <span>Technology</span>
+          </div>
+        </div>
+        <div class="card" data-category="technology">
+          <img src="images/tech4.jpg" alt="VR Headset" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>VR Headset</h3>
+            <span>Technology</span>
+          </div>
+        </div>
+        <div class="card" data-category="technology">
+          <img src="images/tech5.jpg" alt="Server Data Center" loading="lazy" />
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Server Data Center</h3>
+            <span>Technology</span>
+          </div>
+        </div>
+        <div class="card" data-category="technology">
+          <img src="images/tech6.jpg" alt="Mechanical Keyboard" loading="lazy"/>
+          <button class="fav-btn" title="Add to Favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          <div class="card-info">
+            <h3>Mechanical Keyboard</h3>
+            <span>Technology</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div class="lightbox" id="lightbox">
+      <span class="close-btn">&times;</span>
+      <button class="prev-btn">&#10094;</button>
+      <img class="lightbox-img" src="" alt="Full Screen View" />
+      <button class="next-btn">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
