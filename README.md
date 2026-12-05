@@ -135,6 +135,7 @@ You can also use the Live Server extension in Visual Studio Code to run the proj
 
 
 
+
 - GitHub Repository: "View Source Code" (https://github.com/Pragya158/CodeAlpha_imageGallery.git)
 
 ---
