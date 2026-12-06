@@ -131,6 +131,7 @@ You can also use the Live Server extension in Visual Studio Code to run the proj
 
 - Demo Video:
   
+<img width="980" height="551" alt="1000146499" src="https://github.com/user-attachments/assets/390ea9d4-957e-4a22-869f-4a27f499fcf8" />
 
 
 
