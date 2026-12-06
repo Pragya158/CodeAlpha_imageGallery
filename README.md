@@ -74,7 +74,7 @@ JavaScript| Category filtering, lightbox, and interactive functionality
 6. Close the lightbox to return to the main gallery.
 
 ---
-
+```text
 📁 Project Structure
 
 Image-Gallery/
@@ -88,6 +88,7 @@ Image-Gallery/
 ├── script.js
 │
 ├── style.css
+```
 
 Folder Description:
 
